@@ -10,6 +10,7 @@ httpx==0.28.1
 idna==3.13
 playwright==1.58.0
 pyee==13.0.1
+python-dotenv==1.2.2
 python-telegram-bot==22.7
 requests==2.33.1
 schedule==1.2.2
